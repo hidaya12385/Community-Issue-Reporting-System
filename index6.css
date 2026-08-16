@@ -1,0 +1,258 @@
+:root {
+  --indigo: #2b2d6e;
+  --indigo-dark: #1c1d4a;
+  --coral: #e8664a;
+  --ink: #1a1a2e;
+  --paper: #f5f4f9;
+  --card: #ffffff;
+  --border: #e1dfec;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.topbar {
+  background: linear-gradient(135deg, var(--indigo), var(--indigo-dark));
+  color: white;
+  padding: 22px 16px;
+}
+
+.topbar-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mark {
+  font-size: 20px;
+  color: var(--coral);
+  border: 2px solid var(--coral);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.topbar h1 {
+  font-size: 20px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px 16px 60px;
+}
+
+.form-card, .list-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.form-card h2, .list-card h2 {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--indigo-dark);
+}
+
+.field {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a4763;
+}
+
+input {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 15px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: inherit;
+}
+
+input[type="file"] {
+  padding: 8px 10px;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--indigo);
+  box-shadow: 0 0 0 3px rgba(43, 45, 110, 0.12);
+}
+
+.add-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--indigo);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.add-btn:hover { background: var(--indigo-dark); }
+.add-btn:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.list-header h2 { margin: 0; }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-btn {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  background: var(--paper);
+  border-radius: 20px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #4a4763;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: var(--indigo);
+  color: white;
+  border-color: var(--indigo);
+}
+
+.issue-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.issue-card {
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--paper);
+}
+
+.issue-photo {
+  width: 100%;
+  max-height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.issue-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.issue-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.issue-location {
+  font-size: 12.5px;
+  color: #605d78;
+  margin-top: 2px;
+}
+
+.issue-desc {
+  font-size: 13.5px;
+  color: #3a3752;
+  margin: 8px 0;
+}
+
+.status-select {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 12.5px;
+  font-weight: 600;
+  background: var(--card);
+  color: var(--indigo);
+  cursor: pointer;
+}
+
+.status-select.Reported { color: var(--coral); }
+.status-select.Under-Review { color: #b8860b; }
+.status-select.In-Progress { color: var(--indigo); }
+.status-select.Resolved { color: #1f7a4d; }
+
+.issue-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.issue-date {
+  font-size: 12px;
+  color: #8f8ba5;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: var(--coral);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.delete-btn:hover { background: rgba(232, 102, 74, 0.1); }
+.delete-btn:focus-visible { outline: 2px solid var(--coral); }
+
+.empty-state {
+  text-align: center;
+  color: #8f8ba5;
+  font-size: 14px;
+  padding: 20px 0 4px;
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

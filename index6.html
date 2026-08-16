@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Issue Reporting System</title>
+<link rel="stylesheet" href="index6.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="mark">⚠</span>
+      <h1>Issue Reporting</h1>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="form-card">
+      <h2>Report an issue</h2>
+      <form id="issueForm">
+        <div class="field">
+          <label for="issueTitle">Issue</label>
+          <input type="text" id="issueTitle" placeholder="e.g. Broken streetlight" required>
+        </div>
+
+        <div class="field">
+          <label for="location">Location</label>
+          <input type="text" id="location" placeholder="e.g. Near Nyankpala junction" required>
+        </div>
+
+        <div class="field">
+          <label for="description">Description</label>
+          <input type="text" id="description" placeholder="Describe the issue" required>
+        </div>
+
+        <div class="field">
+          <label for="photo">Photo (optional)</label>
+          <input type="file" id="photo" accept="image/*">
+        </div>
+
+        <button type="submit" class="add-btn">Submit report</button>
+      </form>
+    </section>
+
+    <section class="list-card">
+      <div class="list-header">
+        <h2>Reported issues</h2>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Reported">Reported</button>
+          <button class="filter-btn" data-filter="Under Review">In Review</button>
+          <button class="filter-btn" data-filter="In Progress">In Progress</button>
+          <button class="filter-btn" data-filter="Resolved">Resolved</button>
+        </div>
+      </div>
+
+      <ul id="issueList" class="issue-list"></ul>
+      <p id="emptyState" class="empty-state">No issues reported yet. Submit one above.</p>
+    </section>
+
+  </main>
+
+  <script src="index6.js"></script>
+</body>
+</html>
